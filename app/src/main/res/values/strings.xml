@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_RPCN_P2T1</string>
+    <string name="p1img1">Logo database</string>
+    <string name="p1t1">Cuestionario Bases de datos</string>
+    <string name="p2pre1">¿Qué es una base de datos?</string>
+    <string name="p2res1">Un conjunto de programas</string>
+    <string name="p2res2">Un conjunto de datos organizados</string>
+    <string name="p2res3">Un tipo de procesador</string>
+
+    <string name="p2pre2">¿Cuál de los siguientes es un Sistema de Gestión de Bases de Datos (SGBD)?</string>
+    <string name="p2res4">Microsoft Word</string>
+    <string name="p2res5">MySQL</string>
+    <string name="p2res6">Excel</string>
+
+    <string name="p2pre3">¿Qué lenguaje se utiliza comúnmente para manipular bases de datos relacionales?</string>
+    <string name="p2res7">HTML</string>
+    <string name="p2res8">SQL</string>
+    <string name="p2res9">C++</string>
+
+    <string name="p2pre4">¿Qué significa SQL?</string>
+    <string name="p2res10">System Query Language</string>
+    <string name="p2res11">Structured Query Language</string>
+    <string name="p2res12">Simple Query Language</string>
+
+    <string name="p2pre5">¿Cuál es la función principal de una tabla en una base de datos?</string>
+    <string name="p2res13">Guardar imágenes</string>
+    <string name="p2res14">Almacenar registros en filas y columnas</string>
+    <string name="p2res15">Crear interfaces de usuario</string>
+
+    <string name="p2pre6">¿Qué es una clave primaria (Primary Key)?</string>
+    <string name="p2res16">Un campo que se repite</string>
+    <string name="p2res17">Un campo que identifica de forma única cada registro</string>
+    <string name="p2res18">Un campo con datos nulos</string>
+
+    <string name="p2pre7">¿Qué tipo de relación existe cuando una fila de una tabla se relaciona con muchas filas de otra?</string>
+    <string name="p2res19">Uno a uno</string>
+    <string name="p2res20">Uno a muchos</string>
+    <string name="p2res21">Muchos a muchos</string>
+
+    <string name="p2pre8">¿Qué comando se usa para insertar datos en una tabla?</string>
+    <string name="p2res22">INSERT INTO</string>
+    <string name="p2res23">ADD DATA</string>
+    <string name="p2res24">PUSH</string>
+
+    <string name="p2pre9">¿Qué comando se utiliza para eliminar una tabla completa?</string>
+    <string name="p2res25">DELETE</string>
+    <string name="p2res26">DROP TABLE</string>
+    <string name="p2res27">REMOVE</string>
+
+    <string name="p2pre10">¿Qué comando se usa para seleccionar datos de una tabla?</string>
+    <string name="p2res28">SELECT</string>
+    <string name="p2res29">SHOW</string>
+    <string name="p2res30">GET</string>
+
+    <string name="p2pre11">¿Qué es una clave foránea (Foreign Key)?</string>
+    <string name="p2res31">Una clave que proviene de otro país</string>
+    <string name="p2res32">Una clave que conecta dos tablas relacionadas</string>
+    <string name="p2res33">Una clave duplicada</string>
+
+    <string name="p2pre12">¿Qué significa el término “normalización” en bases de datos?</string>
+    <string name="p2res34">Eliminar errores de sintaxis</string>
+    <string name="p2res35">Organizar los datos para reducir redundancia</string>
+    <string name="p2res36">Encriptar la información</string>
+
+    <string name="p2pre13">¿Qué comando se usa para actualizar un registro existente?</string>
+    <string name="p2res37">MODIFY</string>
+    <string name="p2res38">UPDATE</string>
+    <string name="p2res39">REPLACE</string>
+
+    <string name="p2pre14">¿Qué tipo de dato se usa para almacenar texto en SQL?</string>
+    <string name="p2res40">INT</string>
+    <string name="p2res41">CHAR o VARCHAR</string>
+    <string name="p2res42">FLOAT</string>
+
+    <string name="p2pre15">¿Qué comando se usa para crear una nueva tabla?</string>
+    <string name="p2res43">NEW TABLE</string>
+    <string name="p2res44">CREATE TABLE</string>
+    <string name="p2res45">MAKE TABLE</string>
+
+
+</resources>
